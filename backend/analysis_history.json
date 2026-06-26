@@ -1,0 +1,200 @@
+[
+  {
+    "timestamp": "2026-06-26T16:21:38.385357",
+    "text": "BREAKING: Scientists discover that drinking coffee makes you immortal! Researchers at an unnamed university have found that consuming 10 cups of coffee daily extends human life by 200 years. \"This is the most incredible discovery in human history,\" said one anonymous source. The government is trying to suppress this information because big pharmaceutical companies would lose billions. Share this article before they delete it! You won't believe what happens next!",
+    "url": "https://www.bbc.com/news",
+    "title": "",
+    "fake_news_analysis": {
+      "credibility_score": 99.06,
+      "fake_probability": 0.94,
+      "real_probability": 99.06
+    },
+    "sentiment_analysis": {
+      "sentiment": "POSITIVE",
+      "confidence": 99.06
+    },
+    "credibility_indicators": {
+      "indicators": {
+        "sensationalist_words": 1,
+        "exclamation_marks": 3,
+        "all_caps_words": 1,
+        "clickbait_phrases": 2,
+        "unnamed_sources": 1
+      },
+      "total_indicators": 8,
+      "risk_level": "high"
+    },
+    "domain_reputation": {
+      "reputation": "reliable",
+      "confidence": 0.9,
+      "matched_domain": "bbc.com"
+    },
+    "suspicious_highlights": [
+      {
+        "text": "incredible",
+        "category": "sensationalist",
+        "position": 209,
+        "end": 219
+      },
+      {
+        "text": "You won't believe",
+        "category": "clickbait",
+        "position": 430,
+        "end": 447
+      },
+      {
+        "text": "what happens next",
+        "category": "clickbait",
+        "position": 448,
+        "end": 465
+      },
+      {
+        "text": "big pharma",
+        "category": "conspiracy",
+        "position": 338,
+        "end": 348
+      }
+    ],
+    "summary": "Researchers at an unnamed university have found that consuming 10 cups of coffee daily extends human life by 200 years. \"This is the most incredible discovery in human history,\" said one anonymous source. The government is trying to suppress this information because big pharmaceutical companies would lose billions.",
+    "key_points": {
+      "key_points": [
+        "human history",
+        "human life",
+        "researchers",
+        "big pharmaceutical companies",
+        "scientists",
+        "incredible discovery",
+        "wo n't",
+        "breaking",
+        "anonymous source",
+        "share"
+      ],
+      "sentence_count": 6,
+      "word_count": 70
+    },
+    "overall_credibility": 60,
+    "verdict": "Potentially Misleading",
+    "scraped": false
+  },
+  {
+    "timestamp": "2026-06-26T14:51:31.462243",
+    "text": "BREAKING: Scientists discover that drinking coffee makes you immortal! Researchers at an unnamed university have found that consuming 10 cups of coffee daily extends human life by 200 years. \"This is the most incredible discovery in human history,\" said one anonymous source. The government is trying to suppress this information because big pharmaceutical companies would lose billions. Share this article before they delete it! You won't believe what happens next!",
+    "url": "https://www.reuters.com/world/",
+    "title": "",
+    "fake_news_analysis": {
+      "credibility_score": 99.06,
+      "fake_probability": 0.94,
+      "real_probability": 99.06
+    },
+    "sentiment_analysis": {
+      "sentiment": "POSITIVE",
+      "confidence": 99.06
+    },
+    "credibility_indicators": {
+      "indicators": {
+        "sensationalist_words": 1,
+        "exclamation_marks": 3,
+        "all_caps_words": 1,
+        "clickbait_phrases": 2,
+        "unnamed_sources": 1
+      },
+      "total_indicators": 8,
+      "risk_level": "high"
+    },
+    "domain_reputation": {
+      "reputation": "reliable",
+      "confidence": 0.9,
+      "matched_domain": "reuters.com"
+    },
+    "suspicious_highlights": [
+      {
+        "text": "incredible",
+        "category": "sensationalist",
+        "position": 209,
+        "end": 219
+      },
+      {
+        "text": "You won't believe",
+        "category": "clickbait",
+        "position": 430,
+        "end": 447
+      },
+      {
+        "text": "what happens next",
+        "category": "clickbait",
+        "position": 448,
+        "end": 465
+      },
+      {
+        "text": "big pharma",
+        "category": "conspiracy",
+        "position": 338,
+        "end": 348
+      }
+    ],
+    "summary": "Researchers at an unnamed university have found that consuming 10 cups of coffee daily extends human life by 200 years. \"This is the most incredible discovery in human history,\" said one anonymous source. The government is trying to suppress this information because big pharmaceutical companies would lose billions.",
+    "key_points": {
+      "key_points": [
+        "human life",
+        "share",
+        "incredible discovery",
+        "scientists",
+        "human history",
+        "big pharmaceutical companies",
+        "wo n't",
+        "anonymous source",
+        "breaking",
+        "researchers"
+      ],
+      "sentence_count": 6,
+      "word_count": 70
+    },
+    "overall_credibility": 60,
+    "verdict": "Potentially Misleading",
+    "scraped": false
+  },
+  {
+    "timestamp": "2026-06-26T14:43:41.534810",
+    "text": "BREAKING: Scientists discover that drinking coffee makes you immortal! \nResearchers at an unnamed university have found that consuming 10 cups of coffee daily extends human life by 200 years. \n\"This is the most incredible discovery in human history,\" said one anonymous source. \nThe government is trying to suppress this information because big pharmaceutical companies would lose billions. \nShare this article before they delete it! You won't believe what happens next!",
+    "url": "",
+    "fake_news_analysis": {
+      "credibility_score": 99.06,
+      "fake_probability": 0.94,
+      "real_probability": 99.06
+    },
+    "sentiment_analysis": {
+      "sentiment": "POSITIVE",
+      "confidence": 99.06
+    },
+    "credibility_indicators": {
+      "indicators": {
+        "sensationalist_words": 1,
+        "exclamation_marks": 3,
+        "all_caps_words": 1,
+        "clickbait_phrases": 2,
+        "unnamed_sources": 1
+      },
+      "total_indicators": 8,
+      "risk_level": "high"
+    },
+    "summary": "Researchers at an unnamed university have found that consuming 10 cups of coffee daily extends human life by 200 years. \"This is the most incredible discovery in human history,\" said one anonymous source. The government is trying to suppress this information because big pharmaceutical companies would lose billions.",
+    "key_points": {
+      "key_points": [
+        "big pharmaceutical companies",
+        "human history",
+        "incredible discovery",
+        "wo n't",
+        "share",
+        "breaking",
+        "human life",
+        "scientists",
+        "researchers",
+        "anonymous source"
+      ],
+      "sentence_count": 6,
+      "word_count": 70
+    },
+    "overall_credibility": 59.06,
+    "verdict": "Potentially Misleading"
+  }
+]
